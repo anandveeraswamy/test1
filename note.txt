@@ -1,0 +1,11 @@
+step-01-starting-setup - done
+step-02-basic-layout-and-index-page2 - done
+03-config-and-database-setup/
+04-index-from-database/
+05-create-post-get/
+06-create-post-post/
+07-view-single-post/
+08-edit-post/
+09-delete-post/
+10-stats-page/
+11-error-handling-and-polish/
